@@ -1,0 +1,9 @@
+praw
+python-dotenv
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+notebook
+nltk
